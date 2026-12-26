@@ -1,32 +1,41 @@
-## Hi I'm Kajetan Python Developer <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" height="28px" alt="hi">
+## Hi, I'm Kajetan 👋
 
-I'm a young Back-End developer. My goal is to become a Full-stack developer, I devote my free time to astronomy and reading books about money and investing 📖
+**Senior Python Developer & MLOps Engineer** based in Kraków, Poland.
 
-[![Linkedin Badge](https://img.shields.io/badge/-Kajetan-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kajetan-dyrcz/) 
+I build backend systems for e-commerce and put AI to work in real business processes. Most of my experience is in Django, API integrations and the kind of ERP/OMS software that has to keep orders moving every day.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kajetan_Dyrcz-0A66C2?style=flat)](https://www.linkedin.com/in/kajetan-dyrcz/)
+[![Email](https://img.shields.io/badge/Email-kajetan.dyrcz@kdevdigital.com-333333?style=flat)](mailto:kajetan.dyrcz@kdevdigital.com)
 
-#### Languages & Tools
+### What I've worked on
 
-[![Python Badge](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)](#)
-[![django Badge](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](#) 
-[![PHP Badge](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](#)
-[![git Badge](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)](#) 
-[![mysql Badge](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)](#)
-[![sqlite Badge](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)](#)
-[![postgresql Badge](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](#)
-[![heroku Badge](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)](#)
-[![html Badge](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#)
-[![css Badge](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#)
-[![bootstrap Badge](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)](#)
-[![figma Badge](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](#)
-[![vscode Badge](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)](#)
-[![xcode Badge](https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white)](#)
-[![prettier Badge](https://img.shields.io/badge/prettier-1A2C34?style=for-the-badge&logo=prettier&logoColor=F7BA3E)](#)
-[![notion Badge](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](#)
-[![macok Badge](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white)](#)
+- **E-commerce & ERP:** Django ERP/OMS development, an Odoo migration, and EU marketplace integrations across 8 markets
+- **Integrations:** 80+ courier providers connected over SOAP, REST and FTP
+- **AI:** RAG systems and voice agents built with LangChain and ElevenLabs
+- **Data & services:** FastAPI microservices and automated data pipelines on Google Cloud
 
+I also run **Sprint-Web**, where I build websites for businesses.
 
+### Tech stack
 
+**Backend**
 
+![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
+**AI & Cloud**
 
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+**Databases & Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
+
+### Beyond code
+
+🔭 Astronomy · 📈 Investing and the stock market · 🎬 Cinema
